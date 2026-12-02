@@ -447,8 +447,10 @@
       "id": "blog-ar-livre",
       "type": "blog",
       "title": "Tempo ao ar livre",
-      "published": false,
-      "url": null
+      "published": true,
+      "url": "https://www.instagram.com/p/DgcSxS6jAeM/",
+      "post_id": "18101836034554879",
+      "publishedAt": "2026-12-02T10:02:11.750Z"
     },
     {
       "id": "blog-ritual-noturno",
