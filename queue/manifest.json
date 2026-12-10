@@ -410,8 +410,10 @@
       "id": "mitos-saude-bucal",
       "type": "mitos",
       "title": "Mitos saúde bucal",
-      "published": false,
-      "url": null
+      "published": true,
+      "url": "https://www.instagram.com/p/DgwECNXEuaV/",
+      "post_id": "18093418106268248",
+      "publishedAt": "2026-12-10T02:18:15.743Z"
     },
     {
       "id": "mitos-aprender",
