@@ -469,8 +469,10 @@
       "id": "blog-postura",
       "type": "blog",
       "title": "Postura no dia a dia",
-      "published": false,
-      "url": null
+      "published": true,
+      "url": "https://www.instagram.com/p/Dgy8xbRFMpW/",
+      "post_id": "18107886023561784",
+      "publishedAt": "2026-12-11T05:12:32.448Z"
     },
     {
       "id": "blog-refeicoes",
