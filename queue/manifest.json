@@ -506,8 +506,10 @@
       "id": "produto-polyvit",
       "type": "produto",
       "title": "PolyVit A-Z",
-      "published": false,
-      "url": null
+      "published": true,
+      "url": "https://www.instagram.com/p/Dg6dAQSjrAF/",
+      "post_id": "18145788568723046",
+      "publishedAt": "2026-12-14T03:08:53.878Z"
     },
     {
       "id": "produto-colageno-hidrolisado",
