@@ -487,8 +487,10 @@
       "id": "blog-escrever",
       "type": "blog",
       "title": "Escrever para organizar a mente",
-      "published": false,
-      "url": null
+      "published": true,
+      "url": "https://www.instagram.com/p/DhBfayrmgyz/",
+      "post_id": "17920565022665737",
+      "publishedAt": "2026-12-16T20:44:40.573Z"
     },
     {
       "id": "blog-cafeina",
