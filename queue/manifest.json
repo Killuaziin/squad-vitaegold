@@ -478,8 +478,10 @@
       "id": "blog-refeicoes",
       "type": "blog",
       "title": "Refeições que saciam",
-      "published": false,
-      "url": null
+      "published": true,
+      "url": "https://www.instagram.com/p/Dg_29mGoIns/",
+      "post_id": "18106057784638776",
+      "publishedAt": "2026-12-16T05:31:56.614Z"
     },
     {
       "id": "blog-escrever",
